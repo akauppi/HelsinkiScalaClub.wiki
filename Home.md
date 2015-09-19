@@ -6,4 +6,9 @@ The wiki has:
 - useful links collection etc. 
 - anything else "static"
 
-Discussions around Helsinki Scala Club either in the [meetup.com](http://www.meetup.com/Scala-Helsinki/messages/boards/) discussions or in [Gitter](https://gitter.im/akauppi/HelsinkiScalaClub) room.
+## Links
+
+Dynamic discussions in:
+
+- Gitter: [https://gitter.im/akauppi/HelsinkiScalaClub](https://gitter.im/akauppi/HelsinkiScalaClub)
+- meetup.com: [http://www.meetup.com/Scala-Helsinki/messages/boards/](http://www.meetup.com/Scala-Helsinki/messages/boards/)
