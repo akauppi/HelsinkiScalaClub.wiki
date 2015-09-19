@@ -6,8 +6,6 @@ The wiki has:
 - useful links collection etc. 
 - anything else "static"
 
-## Links
-
 Dynamic discussions in:
 
 - Gitter: [https://gitter.im/akauppi/HelsinkiScalaClub](https://gitter.im/akauppi/HelsinkiScalaClub)
